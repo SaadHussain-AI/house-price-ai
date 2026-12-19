@@ -1,0 +1,248 @@
+city,location,latitude,longitude
+Faisalabad,Canal Garden,31.459646000000003,73.172035
+Faisalabad,Canal Road,31.431648,73.155627
+Faisalabad,Civil Lines,31.440088,73.085039
+Faisalabad,Eden Gardens,31.425441,73.145077
+Faisalabad,Eden Orchard,31.484528000000005,73.085066
+Faisalabad,Eden Valley,31.436061,73.154585
+Faisalabad,Faisal Town,31.458576,73.16035500000001
+Faisalabad,Green Town,31.46328,73.097187
+Faisalabad,Gulberg,31.424598,73.061435
+Faisalabad,Lalazar,31.373468,73.129473
+Faisalabad,Madina Town,31.41764,73.120401
+Faisalabad,Millat Road,31.452515,73.09865
+Faisalabad,Millat Town,31.493164,73.102634
+Faisalabad,Model Town,31.424708000000003,73.068688
+Faisalabad,Muslim Town,31.461541,73.086584
+Faisalabad,Nazimabad,31.408594,73.068602
+Faisalabad,Officers Colony,31.429589,73.142782
+Faisalabad,Others,31.4187,73.0791
+Faisalabad,Peoples Colony No 1,31.409546,73.10807700000001
+Faisalabad,Samanabad,31.389912,73.068852
+Faisalabad,Samundari Road,31.34583,73.071685
+Faisalabad,Satellite Town,31.369541,73.066108
+Faisalabad,Satiana Road,31.374283,73.129245
+Faisalabad,Wapda City,31.502824,73.21435
+Faisalabad,Wapda Town,31.483082,73.166882
+Faisalabad,other,31.421522,73.100789
+Islamabad,B-17,33.680640000000004,72.822189
+Islamabad,Bahria Town,33.692638,73.218813
+Islamabad,Bani Gala,33.713488,73.16268000000001
+Islamabad,Bhara kahu,33.737402,73.179159
+Islamabad,CBR Town,33.559385,73.141265
+Islamabad,D-12,33.701636,72.948532
+Islamabad,D-17,33.659746000000005,72.860341
+Islamabad,DHA Defence,33.5244025,73.161392
+Islamabad,E-11,33.698137,72.978215
+Islamabad,F-10,33.691531,73.005431
+Islamabad,F-11,33.683532,72.99041
+Islamabad,F-17,33.631987,72.880297
+Islamabad,F-6,33.730907,73.074431
+Islamabad,F-7,33.720413,73.056493
+Islamabad,F-8,33.713131,73.038383
+Islamabad,FECHS,33.572008000000004,73.174596
+Islamabad,G-10,33.676103999999995,73.01384200000001
+Islamabad,G-11,33.669533,73.000073
+Islamabad,G-13,33.650065000000005,72.96247199999999
+Islamabad,G-15,33.631485999999995,72.926559
+Islamabad,G-8,33.697423,73.049555
+Islamabad,G-9,33.686496500000004,73.036201
+Islamabad,GT Road,33.523954,73.149059
+Islamabad,Garden Town,33.636132,73.11392099999999
+Islamabad,Ghauri Town,33.61855,73.13090799999999
+Islamabad,Gulberg,33.609649,73.17013299999999
+Islamabad,H-13,33.637489,72.972193
+Islamabad,I-10,33.646421000000004,73.03599399999999
+Islamabad,I-14,33.609902000000005,72.967386
+Islamabad,I-8,33.667640000000006,73.07415999999999
+Islamabad,Islamabad Highway,33.647003000000005,73.097826
+Islamabad,Jinnah Avenue,33.709454,73.05543399999999
+Islamabad,Korang Town,33.579034,73.13959100000001
+Islamabad,Madina Town,33.583344,73.151583
+Islamabad,Model Town,33.704801,73.225157
+Islamabad,National Police Foundation O-9,33.570792,73.13251
+Islamabad,Others,33.7294,73.0931
+Islamabad,PWD Housing Scheme,33.570792,73.145256
+Islamabad,Pakistan Town,33.575405,73.143325
+Islamabad,River Garden,33.551696,73.166027
+Islamabad,Soan Garden,33.564427,73.157101
+Islamabad,Wapda Town,33.65851351888,72.813220024109
+Islamabad,other,33.643983,73.122063
+Karachi,Abul Hassan Isphani Road,24.941817,67.098056
+Karachi,Airport,24.902397,67.159803
+Karachi,Allama Iqbal Town,24.926879,67.026472
+Karachi,Bahria Town Karachi,25.020961,67.30881
+Karachi,Bath Island,24.835661,67.028604
+Karachi,Bin Qasim Town,24.852173,67.289715
+Karachi,Cantt,24.937425,67.182856
+Karachi,Civil Lines,24.84567,67.030077
+Karachi,Clifton,24.820432,67.029383
+Karachi,DHA Defence,24.805045,67.064323
+Karachi,Defence View Society,24.838874,67.080156
+Karachi,Delhi Colony,24.831727,67.043931
+Karachi,Fazaia Housing Scheme,25.05711,67.136142253876
+Karachi,Federal B Area,24.92863,67.066677
+Karachi,Frere Town,24.841065,67.037424
+Karachi,Gadap Town,25.022481,67.066727
+Karachi,Garden West,24.873806,67.016224
+Karachi,Gizri,24.820425299061,67.0468
+Karachi,Gulberg Town,24.920135,67.064295
+Karachi,Gulistan-e-Jauhar,24.923142,67.13038399999999
+Karachi,Gulshan-e-Iqbal Town,24.911726,67.086039
+Karachi,Jamshed Road,24.88084,67.04170500000001
+Karachi,Jamshed Town,24.871447,67.058573
+Karachi,Jinnah Avenue,24.901059,67.180904
+Karachi,Khalid Bin Walid Road,24.874922,67.057322
+Karachi,Korangi,24.828138,67.110438
+Karachi,Landhi,24.83866,67.17456
+Karachi,Liaquatabad,24.903253,67.052279
+Karachi,Malir,24.9052,67.187485
+Karachi,Malir Link To Super Highway,24.949734,67.182861
+Karachi,Mehmoodabad,24.853864,67.075562
+Karachi,Navy Housing Scheme Karsaz,24.893299,67.103462
+Karachi,Naya Nazimabad,24.969255,67.039855
+Karachi,Nazimabad,24.916331,67.02664399999999
+Karachi,New Karachi,25.001422,67.061148
+Karachi,North Karachi,24.970688,67.064849
+Karachi,North Nazimabad,24.941744,67.05102
+Karachi,Northern Bypass,25.07576,67.105412
+Karachi,Orangi Town,24.950888,66.97420100000001
+Karachi,Others,24.8615,67.0099
+Karachi,P & T Colony,24.826386,67.045677
+Karachi,Saddar Town,24.861596,67.01821899999999
+Karachi,Scheme 33,24.957361,67.14059300000001
+Karachi,Sea View Apartments,24.791838,67.044668
+Karachi,Shah Faisal Town,24.879964,67.169895
+Karachi,Shaheed Millat Road,24.876976000000003,67.069237
+Karachi,Shahra-e-Faisal,24.863953,67.07503100000001
+Karachi,University Road,24.92252,67.103269
+Karachi,other,24.891029,67.080753
+Lahore,Aashiana Road,31.428051,74.379676
+Lahore,Abdalians Cooperative Housing Society,31.456124,74.268823
+Lahore,Al Rehman Garden,31.595644,74.228218
+Lahore,Al-Kabir Town,31.329958,74.215204
+Lahore,Allama Iqbal Town,31.516947,74.283185
+Lahore,Architects Engineers Housing Society,31.443749,74.259152
+Lahore,Askari,31.460187,74.432459
+Lahore,BOR - Board of Revenue Housing Society,31.478452,74.296846
+Lahore,Baghbanpura,31.584531,74.372978
+Lahore,Bahria Nasheman,31.320354,74.403441
+Lahore,Bahria Orchard,31.317861,74.21814
+Lahore,Bahria Town,31.375514000000003,74.18718299999999
+Lahore,Bedian Road,31.473474,74.429569
+Lahore,Bismillah Housing Scheme,31.598386,74.48082099999999
+Lahore,Canal Bank Housing Scheme,31.572434,74.413002
+Lahore,Canal Fort II,31.585176,74.499197
+Lahore,Canal Garden,31.393209,74.17589699999999
+Lahore,Canal View,31.478159,74.254017
+Lahore,Cantt,31.49858,74.393917
+Lahore,Cavalry Ground,31.500556,74.367728
+Lahore,Central Park Housing Scheme,31.321674,74.38086
+Lahore,College Road,31.416235,74.283073
+Lahore,DHA 11 Rahbar,31.390645000000003,74.252887
+Lahore,DHA Defence,31.4696219398065,74.434512
+Lahore,Daroghewala,31.588479,74.400444
+Lahore,Defence Road,31.395187,74.21050100000001
+Lahore,Divine Gardens,31.502385,74.414506
+Lahore,EME Society,31.434668,74.213576
+Lahore,Eden,31.470253000000003,74.25399200000001
+Lahore,Faisal Town,31.478013,74.304285
+Lahore,Fateh Garh,31.572905,74.404206
+Lahore,Fazaia Housing Scheme,31.369661,74.240912
+Lahore,Ferozepur Road,31.502166,74.333439
+Lahore,GT Road,31.597241138821,74.41412
+Lahore,Garden Town,31.503922,74.323139
+Lahore,Ghous Garden,31.586813,74.48176600000001
+Lahore,Green Cap Housing Society,31.398679377595,74.354968070766
+Lahore,Green Town,31.434742,74.30472900000001
+Lahore,Gulberg,31.505678000000003,74.348202
+Lahore,Gulistan Colony,31.454073,74.35645600000001
+Lahore,Gulshan-e-Ravi,31.551184000000003,74.284058
+Lahore,Harbanspura,31.57568359375,74.42184
+Lahore,Harbanspura Road,31.560697,74.42132600000001
+Lahore,Ichhra,31.533262,74.316587
+Lahore,Islampura,31.566287,74.298735
+Lahore,Izmir Town,31.423683,74.190931
+Lahore,Johar Town,31.466337,74.28139
+Lahore,Jubilee Town,31.409436,74.187155
+Lahore,Kahna,31.373864,74.362316
+Lahore,Khayaban-e-Amin,31.376356,74.264481
+Lahore,Lahore Medical Housing Society,31.581899,74.463515
+Lahore,Lake City,31.354956,74.253073
+Lahore,Lalazaar Garden,31.509067,74.246771
+Lahore,Lalazar,31.466167,74.244961
+Lahore,Liaquatabad,31.563727,74.30259699999999
+Lahore,Madina Town,31.56982,74.425133
+Lahore,Main Canal Bank Road,31.42284,74.286245
+Lahore,Marghzar Officers Colony,31.503776,74.247222
+Lahore,Military Accounts Housing Society,31.421266,74.28397199999999
+Lahore,Millat Road,31.52771,74.292579
+Lahore,Model Town,31.478891,74.326665
+Lahore,Mughalpura,31.571516,74.38429000000001
+Lahore,Multan Road,31.431593,74.179974
+Lahore,Muslim Town,31.519709,74.32281
+Lahore,NFC 1,31.418263,74.268087
+Lahore,Nasheman-e-Iqbal,31.432398,74.249282
+Lahore,Nishtar Colony,31.422218,74.364395
+Lahore,Others,31.5546,74.3572
+Lahore,PCSIR Housing Scheme,31.452023,74.26255
+Lahore,PIA Housing Scheme,31.44785,74.278986
+Lahore,Pak Arab Housing Society,31.432105,74.349117
+Lahore,Paragon City,31.528941,74.45399499999999
+Lahore,Park View Villas,31.453414,74.202003
+Lahore,Punjab Coop Housing Society,31.458979,74.373565
+Lahore,Punjab Govt Employees Society,31.443383,74.286324
+Lahore,Raiwind Road,31.429249,74.230785
+Lahore,Revenue Society,31.448966,74.291825
+Lahore,Sabzazar Scheme,31.523532,74.26374399999999
+Lahore,Samanabad,31.539206,74.305515
+Lahore,Shadab Garden,31.422804,74.355125
+Lahore,Shadbagh,31.602644,74.340019
+Lahore,Shah Jamal,31.528032,74.330063
+Lahore,Shahdara,31.626564,74.281826
+Lahore,Shershah Colony - Raiwind Road,31.410095,74.222553
+Lahore,State Life Housing Society,31.446824,74.402375
+Lahore,Sui Gas Housing Society,31.453561,74.398513
+Lahore,Taj Bagh Scheme,31.563252,74.413877
+Lahore,Tajpura,31.557474,74.401431
+Lahore,Tariq Gardens,31.420094,74.254174
+Lahore,Township,31.451804,74.310436
+Lahore,Valencia Housing Society,31.40537,74.257078
+Lahore,Walton Road,31.477098,74.357271
+Lahore,Wapda Town,31.432764,74.266148
+Lahore,other,31.496091,74.309937
+Rawalpindi,Adiala Road,33.550869,73.05618199999999
+Rawalpindi,Afshan Colony,33.595247,73.02359100000001
+Rawalpindi,Airport Housing Society,33.590885,73.13353000000001
+Rawalpindi,Askari 14,33.543004,73.067576
+Rawalpindi,Bahria Town Rawalpindi,33.502547917073,73.101611
+Rawalpindi,Cantt,33.6111315,73.0720165
+Rawalpindi,Chaklala Scheme,33.656924,73.143826
+Rawalpindi,Chakri Road,33.543125,72.98946
+Rawalpindi,Civil Lines,33.587309999999995,73.06875600000001
+Rawalpindi,College Road,33.573004,73.109043
+Rawalpindi,Defence Road,33.536816067733,73.101267814636
+Rawalpindi,Dhok Sayedan Road,33.588073,73.012279
+Rawalpindi,GT Road,33.495074,73.196914
+Rawalpindi,Ghauri Town,33.622767,73.127074
+Rawalpindi,Girja Road,33.564923,72.993558
+Rawalpindi,Gulistan Colony,33.56904,73.095295
+Rawalpindi,Gulraiz Housing Scheme,33.5628,73.10714399999999
+Rawalpindi,Gulshan Abad,33.530556,73.06126400000001
+Rawalpindi,Gulzar-e-Quaid Housing Society,33.600376000000004,73.130983
+Rawalpindi,Islamabad Highway,33.600268,73.12944300000001
+Rawalpindi,Khayaban-e-Sir Syed,33.638847,73.048089
+Rawalpindi,Lalazar,33.566573,73.056579
+Rawalpindi,Media Town,33.560887,73.125937
+Rawalpindi,Misryal Road,33.600512236518995,72.99803066260199
+Rawalpindi,Muslim Town,33.628609999999995,73.092252
+Rawalpindi,Others,33.5984,73.0441
+Rawalpindi,Peshawar Road,33.602664000000004,73.03019599999999
+Rawalpindi,Range Road,33.59859301251,73.018003463876
+Rawalpindi,Sadiqabad,33.632397631086995,73.080732822418
+Rawalpindi,Samarzar Housing Society,33.527739000000004,73.044534
+Rawalpindi,Satellite Town,33.638436,73.074342
+Rawalpindi,Shalley Valley,33.597548,73.014176
+Rawalpindi,Tulsa Road,33.567664,73.052858
+Rawalpindi,Westridge,33.614905,73.021817
+Rawalpindi,other,33.592640662816,73.070615
