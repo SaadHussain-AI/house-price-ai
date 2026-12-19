@@ -47,15 +47,18 @@ with tab1:
             if asking > hi: st.error(f"❌ Overpriced: fair price se {diff:.0f}% zyada")
             elif asking < lo: st.success(f"🔥 Great deal: fair price se {abs(diff):.0f}% kam")
             else: st.warning(f"✅ Fair range mein hai ({diff:+.0f}%)")
-
 with tab2:
     mc = st.selectbox("City dekho", sorted(MAP.city.unique()), key="mapcity")
     d = MAP[MAP.city == mc].copy(); d["price_per_marla"] = d.price / d.marla
-    fig = px.scatter_mapbox(d, lat="latitude", lon="longitude", color="price_per_marla",
-                            hover_name="location", zoom=10, height=550,
-                            color_continuous_scale="Turbo", range_color=(d.price_per_marla.quantile(.05), d.price_per_marla.quantile(.95)))
-    fig.update_layout(mapbox_style="open-street-map", margin=dict(l=0, r=0, t=0, b=0))
-    st.plotly_chart(fig, use_container_width=True)
+    new_api = hasattr(px, "scatter_map")          # naya plotly: scatter_map, purana: scatter_mapbox
+    scatter = px.scatter_map if new_api else px.scatter_mapbox
+    fig = scatter(d, lat="latitude", lon="longitude", color="price_per_marla",
+                  hover_name="location", zoom=10, height=550,
+                  color_continuous_scale="Turbo",
+                  range_color=(d.price_per_marla.quantile(.05), d.price_per_marla.quantile(.95)))
+    fig.update_layout(**{("map_style" if new_api else "mapbox_style"): "open-street-map"},
+                      margin=dict(l=0, r=0, t=0, b=0))
+    st.plotly_chart(fig, width="stretch")
     top = d.groupby("location").price_per_marla.median().sort_values(ascending=False).head(10)
     st.subheader("Sab se mehngay areas (PKR/marla)"); st.bar_chart(top)
 
@@ -64,5 +67,5 @@ with tab3:
     st.dataframe(pd.DataFrame(M["results"]).T.style.format({"R2": "{:.3f}", "MAE_PKR": "{:,.0f}", "MAPE_%": "{:.1f}"}))
     st.subheader("Feature Importance (Permutation)")
     imp = pd.Series(M["importance"]).sort_values()
-    st.plotly_chart(px.bar(imp, orientation="h", labels={"value": "Importance", "index": "Feature"}), use_container_width=True)
+    st.plotly_chart(px.bar(imp, orientation="h", labels={"value": "Importance", "index": "Feature"}), width="stretch")
     st.caption(f"Training rows: {M['rows']:,} | 80% prediction interval coverage: {M['interval_coverage']*100:.1f}%")
